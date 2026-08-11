@@ -87,7 +87,7 @@ DB_PWD=your_actual_password_here
 DB_DRIVER={ODBC Driver 18 for SQL Server}
 ```
 
-.env is excluded from version control via .gitignore, so local credentials such as database passwords are not committed. Only the .env.example template, containing placeholder values, is committed.
+Security: .env is excluded from version control via .gitignore, so local credentials such as database passwords are not committed to the repository. Only the .env.example template, containing placeholder values, is committed.
 
 Then run:
 
