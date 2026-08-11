@@ -1,0 +1,29 @@
+# Environment / credentials
+.env
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Generated / temporary files
+*.log
+*.tmp
+*.bak
+
+# Node.js / Electron
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
